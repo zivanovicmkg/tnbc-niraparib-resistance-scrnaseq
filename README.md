@@ -6,7 +6,7 @@ Analysis code for the manuscript
 > (authors, journal and DOI to be added on publication)
 
 The study profiles three MDA-MB-231 sublines by 10x Genomics scRNA-seq (17,953 cells):
-parental cells and two niraparib-resistant sublines that share a common selection history
+a niraparib-sensitive control subline and two niraparib-resistant sublines that share a common selection history
 and differ in their long-term maintenance concentration. The code covers preprocessing and
 clustering, dynamical RNA velocity (scVelo), CellRank fate analysis, a seven-configuration
 parameter sweep defining the consensus driver genes, latent-time correlation and enrichment,
@@ -20,7 +20,7 @@ The data objects use the original sample labels. Figures and the manuscript use 
 
 | In data / code | In manuscript | Description | Colour |
 |---|---|---|---|
-| `C231` | **NP231** | parental, niraparib-naïve | `#0000FF` |
+| `C231` | **NP231** | niraparib-sensitive control, passaged in niraparib-free medium | `#0000FF` |
 | `N231` | **HP231** | resistant, maintained at the higher niraparib concentration | `#FF8000` |
 | `N436` | **LP231** | resistant, maintained at the lower niraparib concentration | `#00C000` |
 
@@ -46,7 +46,7 @@ env/                           conda environment files
 
 | Data | Location |
 |---|---|
-| Cell Ranger filtered matrices, processed AnnData objects, result tables | Zenodo, DOI to be added |
+| Cell Ranger filtered matrices, processed AnnData objects, result tables | [10.5281/zenodo.25753365](https://doi.org/10.5281/zenodo.25753365) |
 | Raw sequencing reads (FASTQ) | available from the corresponding authors upon reasonable request |
 | GSE297522 count table | [GEO GSE297522](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297522) |
 
