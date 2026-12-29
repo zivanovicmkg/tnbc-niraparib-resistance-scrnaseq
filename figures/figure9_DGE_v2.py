@@ -64,18 +64,18 @@ DISP = {'C231': 'NP231', 'N231': 'HP231', 'N436': 'LP231'}
 SAMPLE_COLORS = {'C231': '#0000FF', 'N231': '#FF8000', 'N436': '#00C000'}
 
 PANELS = [
-    ('A', 'Drug transporters', [
+    ('A', 'Drug-transporter-related genes', [
         ('Efflux pumps', ['ABCB1', 'ABCG2', 'ABCC1', 'ABCC2']),
         ('Cu/Pt', ['ATP7A', 'ATP7B']),
         ('Influx', ['SLC31A1']),
     ]),
-    ('B', 'EMT genes', [
+    ('B', 'EMT-related genes', [
         ('Master TFs', ['SNAI1', 'SNAI2', 'TWIST1', 'ZEB1', 'ZEB2']),
         ('Mesenchymal', ['VIM', 'CDH2', 'FN1']),
         ('Epith.', ['CDH1']),
         ('Effectors', ['TGFB1', 'MMP2', 'MMP9']),
     ]),
-    ('C', 'DNA-damage response', [
+    ('C', 'DDR-related genes', [
         ('PARP', ['PARP1', 'PARP2', 'PARG']),
         ('Homologous recombination', ['BRCA1', 'BRCA2', 'PALB2', 'RAD51', 'RAD51C',
                                       'MRE11', 'RAD50', 'NBN', 'RBBP8']),

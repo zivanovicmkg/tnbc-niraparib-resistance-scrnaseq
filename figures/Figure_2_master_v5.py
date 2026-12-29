@@ -78,9 +78,9 @@ SAMPLE_PALETTE = {'C231': '#0000FF', 'N231': '#FF8000', 'N436': '#00C000'}
 DISP = {'C231': 'NP231', 'N231': 'HP231', 'N436': 'LP231'}
 SAMPLES = ['C231', 'N231', 'N436']
 SAMPLE_TITLES = {
-    'C231': 'NP231 (parental)',
-    'N231': 'HP231 (high dose)',
-    'N436': 'LP231 (low dose)',
+    'C231': 'NP231',
+    'N231': 'HP231',
+    'N436': 'LP231',
 }
 
 CLUSTER_PALETTE = {
@@ -353,7 +353,7 @@ for cat in ms_cats:
     elif is_terminal:
         ax_C.scatter([cx], [cy], s=120, c='black', edgecolors='white',
                      linewidths=1.0, marker='o', zorder=10)
-        ax_C.text(cx, cy, f'M{cat}*', fontsize=6, fontweight='bold',
+        ax_C.text(cx, cy, f'M{cat}', fontsize=6, fontweight='bold',
                   color='white', ha='center', va='center', zorder=11)
     else:
         ax_C.scatter([cx], [cy], s=95, c='white', edgecolors='black',
@@ -527,12 +527,12 @@ def draw_fate_subpanel(ax, cax, fate_arr, cmap, title, centroid_xy, marker_kind)
     return cb
 
 cb_D_l = draw_fate_subpanel(ax_D_left, cax_D_left, fate3, plt.cm.Purples,
-                             'Fate 3 (resistant terminal)',
+                             'Fate 3 (M3)',
                              centroids['3'], 'star')
 cb_D_l.set_label('fate_3 prob.', fontsize=6.5, labelpad=1.5)
 
 cb_D_r = draw_fate_subpanel(ax_D_right, cax_D_right, fate0, plt.cm.RdPu,
-                             'Fate 0 (QC artifact)',
+                             'Fate 0 (M0, QC)',
                              centroids['0'], 'cross')
 cb_D_r.set_label('fate_0 prob.', fontsize=6.5, labelpad=1.5)
 

@@ -1,4 +1,4 @@
-# data (GEO / Zenodo, not GitHub)
+# data (Zenodo, not GitHub)
 *.h5ad
 *.h5ad.bak*
 *.loom

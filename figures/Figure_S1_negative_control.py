@@ -143,6 +143,8 @@ for sp_n in ['left', 'bottom']:
     ax1.spines[sp_n].set_color('black')
 ax1.tick_params(axis='y', length=2, width=0.5)
 ax1.tick_params(axis='x', length=2, width=0.5)
+fig.text(0.005, 0.98, 'A', fontsize=11, fontweight='bold', va='top', ha='left')
+fig.text(0.525, 0.98, 'B', fontsize=11, fontweight='bold', va='top', ha='left')
 ax1.set_title('Velocity confidence', fontsize=7.5, fontweight='bold',
               loc='left', pad=3)
 

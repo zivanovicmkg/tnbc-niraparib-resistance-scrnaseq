@@ -27,6 +27,7 @@ import pandas as pd
 import scanpy as sc
 import matplotlib.pyplot as plt
 from matplotlib.colors import ListedColormap, BoundaryNorm
+from matplotlib.patches import Patch
 from scipy.stats import spearmanr
 
 # ============================================================
@@ -63,7 +64,8 @@ TOP40_CSV = DATA_ROOT + "/velocity/03_outputs/tabular/latent_time_programs_nmf/n
 
 N_BINS = 300
 
-SAMPLE_PALETTE = {'C231': '#4575B4', 'N231': '#FDB863', 'N436': '#B2182B'}
+SAMPLE_PALETTE = {'C231': '#0000FF', 'N231': '#FF8000', 'N436': '#00C000'}
+DISP = {'C231': 'NP231', 'N231': 'HP231', 'N436': 'LP231'}
 CLUSTER_PALETTE = [
     '#1F77B4', '#FF7F0E', '#2CA02C', '#D62728', '#9467BD',
     '#8C564B', '#E377C2', '#9E9E9E', '#BCBD22', '#17BECF',
@@ -209,12 +211,16 @@ gs = fig.add_gridspec(
 # ============================================================
 # Track 1: sample
 ax_s = fig.add_subplot(gs[0, 0])
-sample_codes = np.array([list(SAMPLE_PALETTE.keys()).index(s) if s in SAMPLE_PALETTE else 0
+sample_codes = np.array([list(SAMPLE_PALETTE.keys()).index(s) if s in SAMPLE_PALETTE else np.nan  # empty bin: white
                          for s in ann_sample])
 sample_cmap = ListedColormap([SAMPLE_PALETTE[s] for s in SAMPLE_PALETTE.keys()])
 ax_s.imshow(sample_codes.reshape(1, -1), aspect='auto',
             cmap=sample_cmap, vmin=0, vmax=len(SAMPLE_PALETTE)-1,
             interpolation='nearest')
+ax_s.legend(handles=[Patch(facecolor=SAMPLE_PALETTE[s], edgecolor='black', linewidth=0.4, label=DISP[s])
+                     for s in SAMPLE_PALETTE],
+            loc='upper left', bbox_to_anchor=(1.01, 1.25), frameon=False, fontsize=6,
+            handlelength=0.8, handleheight=0.8, handletextpad=0.5, labelspacing=0.35, borderpad=0)
 ax_s.set_yticks([0]); ax_s.set_yticklabels(['Sample'], fontsize=6.0)
 ax_s.set_xticks([])
 for sp in ax_s.spines.values():

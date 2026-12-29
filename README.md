@@ -2,7 +2,7 @@
 
 Analysis code for the manuscript
 
-> **Functional and single-cell transcriptomic characterization of niraparib resistance following long-term PARP inhibition in triple-negative breast cancer**
+> **Cellular and transcriptional adaptations to prolonged niraparib exposure in a BRCA1-wild-type TNBC model of acquired resistance**
 > (authors, journal and DOI to be added on publication)
 
 The study profiles three MDA-MB-231 sublines by 10x Genomics scRNA-seq (17,953 cells):
@@ -46,8 +46,8 @@ env/                           conda environment files
 
 | Data | Location |
 |---|---|
-| Raw FASTQ, Cell Ranger filtered matrices | GEO, accession to be added |
-| Processed AnnData objects and result tables | Zenodo, DOI to be added |
+| Cell Ranger filtered matrices, processed AnnData objects, result tables | Zenodo, DOI to be added |
+| Raw sequencing reads (FASTQ) | available from the corresponding authors upon reasonable request |
 | GSE297522 count table | [GEO GSE297522](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297522) |
 
 Large files (`.h5ad`, `.loom`, `.mtx`, count tables) are not stored in this repository.

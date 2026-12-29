@@ -58,7 +58,7 @@ Consensus drivers: genes in the top-likelihood lists of ≥ 6/7 variants (n = 17
 
 ## Statistics in figures
 
-- Two-sided Wilcoxon rank-sum (`scipy.stats.ranksums`); Cliff's δ as effect size.
+- Two-sided Wilcoxon rank-sum / Mann–Whitney U test (`scipy.stats.mannwhitneyu`); Cliff's δ as effect size.
 - p-values below 1×10⁻³⁰ displayed as `p < 1×10⁻³⁰`.
 
 ## Validation dataset (GSE297522)
